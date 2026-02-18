@@ -1,0 +1,17 @@
+# Dependencias para el Proyecto de EDA - League of Legends
+# Python 3.8+
+
+# Manipulación y análisis de datos
+pandas==2.0.0
+numpy==1.24.0
+
+# Visualización
+matplotlib==3.7.0
+seaborn==0.12.0
+
+# Entorno de desarrollo
+jupyter==1.0.0
+notebook==6.5.0
+
+# Utilidades
+pathlib2==2.3.7  # Para compatibilidad con Python < 3.4
